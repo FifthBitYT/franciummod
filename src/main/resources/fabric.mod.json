@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "franciummod",
+	"version": "1.0.0",
+	"name": "Francium Mod",
+	"description": "Adds explosive francium ore to Minecraft. Mine at your own risk!",
+	"authors": [
+		"FifthBit"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "MIT",
+	"icon": "assets/franciummod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.fifthbit.franciummod.FranciumMod"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.15.0",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
